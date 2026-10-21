@@ -47,7 +47,7 @@ const problemSteps = [
 const solutionPillars = [
   { icon: Unplug, title: 'Canal Externo e independente', description: 'Sem vínculo com a empresa, sem conflito de interesse.' },
   { icon: MousePointerClick, title: 'Sob demanda e confidencial', description: 'O colaborador aciona quando quiser, sem intermediários.' },
-  { icon: BadgeCheck, title: 'Sem custo para o colaborador', description: 'Orientação inicial gratuita, sem burocracia.' },
+  { icon: BadgeCheck, title: 'Sem custo para o colaborador', description: 'Orientação inicial gratuita,\nsem burocracia.' },
 ];
 
 const solutionThemes = [
@@ -202,7 +202,7 @@ export default function Avaliacao() {
                       <pillar.icon className="h-7 w-7 text-primary" />
                     </div>
                     <h3 className="text-lg font-semibold text-foreground">{pillar.title}</h3>
-                    <p className="text-sm text-muted-foreground leading-relaxed">{pillar.description}</p>
+                    <p className="text-sm text-muted-foreground leading-relaxed whitespace-pre-line">{pillar.description}</p>
                   </div>
                 </ScrollReveal>
               ))}
