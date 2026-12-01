@@ -8,6 +8,13 @@
       "when": 1796136847630,
       "tag": "0000_admin_insert_leads",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796136938049,
+      "tag": "0001_drop_open_material_views_insert",
+      "breakpoints": true
     }
   ]
 }

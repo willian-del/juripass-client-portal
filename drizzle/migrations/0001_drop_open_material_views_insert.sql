@@ -1,0 +1,1 @@
+DROP POLICY IF EXISTS "Anyone can insert material_views" ON public.material_views;
